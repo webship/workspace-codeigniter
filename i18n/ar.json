@@ -1,0 +1,12 @@
+{
+  "--install --add-users --shield` from a sites folder (dev, test, sandboxes, demos),": "--install --add-users --shield` من مجلد مواقع (dev وtest وsandboxes وdemos)،",
+  ".ddev.site,": ".ddev.site،",
+  "\"` runs spark in it,": "\"` يشغّل spark فيه،",
+  "` says what the app is; `--run \"": "` يبيّن ماهية التطبيق؛ و`--run \"",
+  "` sets up webship-js with the CodeIgniter step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات CodeIgniter؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-codeigniter-project.sh": "`bash cmd-codeigniter-project.sh",
+  "`bash cmd-tools-codeigniter-spark.sh": "`bash cmd-tools-codeigniter-spark.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a container like every other project (project type php, docroot public): on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر (نوع المشروع php، وdocroot هو public): على DDEV افتراضيًا، على https://",
+  "CodeIgniter": "CodeIgniter"
+}
