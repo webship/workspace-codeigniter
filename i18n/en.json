@@ -1,0 +1,11 @@
+[
+  "--install --add-users --shield` from a sites folder (dev, test, sandboxes, demos),",
+  ".ddev.site,",
+  "\"` runs spark in it,",
+  "` says what the app is; `--run \"",
+  "` sets up webship-js with the CodeIgniter step pack; `--run` runs the suite.",
+  "`bash cmd-codeigniter-project.sh",
+  "`bash cmd-tools-codeigniter-spark.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a container like every other project (project type php, docroot public): on DDEV by default, at https://"
+]
