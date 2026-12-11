@@ -217,6 +217,16 @@ none, and makes sure the default accounts are on the app. The app starter keeps 
 tests in `tests/`; the webship-js folders live beside them. Run it again and it adds what is
 missing and keeps what you changed.
 
+The scenarios tagged `@development` (the debug page, the debug toolbar) are out of a normal run. A
+`--tags` given to `cmd-tools-testing.sh` takes the place of that filter (Webship Workspace 1.0.69 or
+newer, webship/workspace#1103), so switch the app and run them:
+
+```bash
+bash cmd-tools-codeigniter-spark.sh myapp --environment development
+bash cmd-tools-testing.sh myapp --run --tags @development
+bash cmd-tools-codeigniter-spark.sh myapp --environment production
+```
+
 `tests/features/site.feature` passes on an app built with `--install --add-users --shield`, in
 development and in production. The features of the step pack also open four pages a new app does
 not have (a page for any signed-in account, one for the admin group, one for a permission, and an
