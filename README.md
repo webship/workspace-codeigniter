@@ -1,5 +1,9 @@
 # @webship.co/workspace-codeigniter
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-codeigniter) · [GitHub](https://github.com/webship/workspace-codeigniter) · [Issues](https://github.com/webship/workspace-codeigniter/issues) · [Releases](https://github.com/webship/workspace-codeigniter/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/codeigniter) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 CodeIgniter for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder
 that makes a real CodeIgniter app in a container from the official app starter, with the official
 auth library (Shield) on request, a spark tool for the apps it built, the default accounts, the
@@ -13,7 +17,7 @@ unchanged.
 
 It is made from the reference platform plugin, `@webship.co/workspace-wordpress`.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -22,6 +26,8 @@ bash core/scripts/plugins.sh --activate codeigniter --with-needs                
 bash core/scripts/plugins.sh --install codeigniter                                       # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure codeigniter                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require codeigniter --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -90,6 +96,19 @@ only this:
 | Accounts | WP-CLI | A seeder of the auth library's user model, run by spark for the time of the call |
 | Users menu of the row | Reads the project type | On DDEV it does not apply (the type is `php`): `cmd-tools-codeigniter-spark.sh --add-users`, or `cmd-tools-add-users.sh <name> codeigniter`. On another runtime the plugin's claim gives the row the list (see [Runtimes](#runtimes)) |
 
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of CodeIgniter (the build makes them with its own tools).
+
+| User | Role in CodeIgniter | What they can do |
+| --- | --- | --- |
+| `admin` | group admin | Admin area |
+| `developer` | group developer | admin.settings permission |
+| `user` | group user | Default group |
+| `banned` | group user, banned | Login refused |
+
+Roles as CodeIgniter documents them: https://shield.codeigniter.com/1.4/quick_start_guide/using_authorization/
+
 ## The commands
 
 Run them from a sites folder. `--help` is safe on both.
@@ -118,7 +137,6 @@ starter with Composer in the web container, and writes its `.env`: the address, 
 own database settings and the sender of its mail (the app sends through the web container's
 sendmail, which the container tool hands to its mail catcher). A project of the same name is
 deleted first.
-
 
 ### Runtimes
 
